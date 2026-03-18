@@ -23,3 +23,7 @@ The system should:
 - Application: Secrets, keys and certificates must not be stored in application configuration rather on a secrets/key/certficate manager solution.
 - RBAC: Controlled/restricted access to the secrets manager.
 - Data security: Data ought to be protected during transit and at rest given the the nature of the information and the amount of PII that the system processes and stores.
+
+## Infrastructure
+
+The API will be hosted on Azure using Azure SQL as database.
